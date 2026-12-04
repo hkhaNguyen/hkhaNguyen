@@ -16,6 +16,7 @@
 IT student who loves turning ideas into things people can see and play with. I often design my own screens before building them, so I care about the details that get lost between mockup and code: spacing, states, motion, and feel.
 
 🎨 **Frontend:** growing in React & TypeScript for the web and Flutter & Dart for web + mobile.
+
 🎮 **Game dev:** building my own games, from idea to playable.
 
 ## Projects
