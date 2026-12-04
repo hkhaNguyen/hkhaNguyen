@@ -36,7 +36,3 @@ IT student who loves turning ideas into things people can see and play with. I o
 <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=hkhaNguyen&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=B026FF&text_color=C9D1D9&count_private=true" alt="GitHub stats" />
 <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=hkhaNguyen&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9&langs_count=8" alt="Top languages" />
 </p>
-
-<p align="center">
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=hkhaNguyen&bg_color=0D1117&color=5BCDEC&title_color=5BCDEC&line=5BCDEC&point=FFFFFF&area=true&area_color=5BCDEC&hide_border=true" alt="Contribution graph" />
-</p>
