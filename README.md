@@ -16,7 +16,6 @@
 IT student who loves turning ideas into things people can see and play with. I often design my own screens before building them, so I care about the details that get lost between mockup and code: spacing, states, motion, and feel.
 
 🎨 **Frontend:** growing in React & TypeScript for the web and Flutter & Dart for web + mobile.
-
 🎮 **Game dev:** building my own games, from idea to playable.
 
 ## Projects
@@ -39,5 +38,5 @@ IT student who loves turning ideas into things people can see and play with. I o
 </p>
 
 <p align="center">
-<img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=hkhaNguyen&bg_color=0D1117&color=5BCDEC&title_color=5BCDEC&line=5BCDEC&point=FFFFFF&area=true&area_color=5BCDEC&hide_border=true" alt="Contribution graph" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=hkhaNguyen&bg_color=0D1117&color=5BCDEC&title_color=5BCDEC&line=5BCDEC&point=FFFFFF&area=true&area_color=5BCDEC&hide_border=true" alt="Contribution graph" />
 </p>
